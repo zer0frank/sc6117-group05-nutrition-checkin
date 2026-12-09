@@ -29,7 +29,7 @@ those gaps. It does nothing unless `PUBLIC_DEMO` is set, so local runs are uncha
 
 1. Sign in at https://share.streamlit.io with the GitHub account that owns the repository.
 2. **Create app**, choose the repository, branch `main` and main file `app.py`.
-3. Open **Advanced settings**, pick a Python version (3.10 or newer) and paste the secrets from [`.streamlit/secrets.toml.example`](../.streamlit/secrets.toml.example) with real values.
+3. Open **Advanced settings**, pick **Python 3.12** (3.10 to 3.13 work; do not pick 3.14, whose pyarrow build is missing for the pinned Streamlit) and paste the secrets from [`.streamlit/secrets.toml.example`](../.streamlit/secrets.toml.example) with real values.
 4. Deploy. If the build does not install the locked dependencies, run `uv export --no-dev --no-hashes -o requirements.txt`, commit the file and redeploy.
 5. Share the passcode with the instructor and teammates separately (for example in the submission notes). Do not put it in the repository, slides or README.
 

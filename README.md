@@ -10,7 +10,7 @@ SC6117 capstone, Track 3 (Nutrition & Training Agent). A single-user, local Stre
 
 ## Requirements
 
-- Python 3.10+ and [uv](https://docs.astral.sh/uv/)
+- Python 3.10 to 3.13 (3.12 is pinned in `.python-version`; 3.14 is not supported yet because Streamlit 1.51 requires `pyarrow<22`) and [uv](https://docs.astral.sh/uv/), which downloads the right Python for you
 - An OpenAI API key for photo recognition, vision label OCR, the coach and the weekly planner agent
 - Optional: Tesseract (with English data) for offline label OCR; a USDA FoodData Central key for the fallback lookup
 

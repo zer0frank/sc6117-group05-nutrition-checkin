@@ -7,11 +7,16 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # Streamlit 1.51 needs pyarrow<22, which has no Python 3.14 build yet.
+        python: ["3.10", "3.12", "3.13"]
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
       - name: Install from the lockfile (fails if uv.lock is stale)
-        run: uv sync --locked
+        run: uv sync --locked --python ${{ matrix.python }}
       - name: Lint
         run: uv run ruff check .
       - name: Unit and Streamlit AppTest suite (no API keys needed)
