@@ -9,6 +9,8 @@ from contextlib import closing
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import guard
+
 ROOT = Path(__file__).resolve().parent
 SAMPLE = ROOT / "data" / "samples" / "oats-label.png"
 SOURCE = "https://digitalassets.pepsico.com/m/3462d84914f5228c/original/00030000010204_L1.pdf"
@@ -67,7 +69,8 @@ def portion_values(basis, nutrients, grams):
 
 
 def connect():
-    db = sqlite3.connect(os.getenv("NUTRITION_LOG_DB", str(ROOT / "meals.sqlite3")))
+    default = os.getenv("NUTRITION_LOG_DB", str(ROOT / "meals.sqlite3"))
+    db = sqlite3.connect(guard.db_path(default))
     db.execute("CREATE TABLE IF NOT EXISTS meals (token TEXT PRIMARY KEY, day TEXT, record TEXT)")
     return db
 

@@ -39,8 +39,13 @@ Without an API key you can still use **Plan checks**, label text pasting, the di
 | `FDC_API_KEY` | Optional USDA key; `DEMO_KEY` (rate limited) is used if empty |
 | `OCR_BACKEND` | `auto` (Tesseract if on PATH, else vision model), `tesseract` (local only) or `vision` |
 | `NUTRITION_LOG_DB` | Optional path of the SQLite log (default `meals.sqlite3`, git-ignored). Use a separate file for rehearsals |
+| `PUBLIC_DEMO`, `APP_PASSCODE`, `SESSION_LLM_CALLS`, `GLOBAL_LLM_CALLS_PER_DAY` | Public deployment only: passcode gate, model-call budgets, per-session data. Leave empty locally. See [docs/DEPLOY.md](docs/DEPLOY.md) |
 
-Non-empty `.env` values take priority over exported environment variables.
+Non-empty `.env` values take priority over exported environment variables. On Streamlit Community Cloud the same keys can come from the app's Secrets.
+
+### Public demo (optional)
+
+The system runs locally from this README; a hosted copy is optional. A public URL needs the guards in `guard.py` (passcode, per-session and daily model-call budgets, per-session temporary data). Setup, limits and a verification checklist: [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ## How it works
 
@@ -59,7 +64,7 @@ Schema, policies, extension points and known limits of the validator: [docs/CONS
 ## Tests and checks
 
 ```sh
-uv run python -m unittest        # 64 tests, includes Streamlit AppTest flows; no API key needed
+uv run python -m unittest        # 76 tests, includes Streamlit AppTest flows; no API key needed
 uv run ruff check .
 uv run python evaluate.py        # 19 constraint regression scenarios
 uv run python evaluate_weeks.py  # 36 synthetic generated weeks through the validator
@@ -89,6 +94,7 @@ app.py              Streamlit entry point and navigation
 core.py             Label parsing, OCR dispatch, meal persistence
 vision.py           OpenAI calls, nutrition lookup (SG FoodID then USDA)
 sgfoodid.py         Local SG FoodID search
+guard.py            Public-deployment guards (off unless PUBLIC_DEMO is set)
 photo_ui.py         Meal photo / text capture and review
 journal.py          Plans, sessions and diary storage
 journal_ui.py       Diary and training screens
@@ -99,7 +105,7 @@ plan_ui.py          Plan checks screen
 demo_data.py        Teaching catalog and fixtures
 evaluate*.py, meal_metrics.py   Evaluation scripts
 data/               SG FoodID export, fixtures, evaluation outputs, sample label
-docs/               Validator reference and demo scripts
+docs/               Validator reference, demo scripts, deployment guide
 test_*.py           Unit and AppTest suites
 ```
 

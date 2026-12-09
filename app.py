@@ -2,6 +2,7 @@ from uuid import uuid4
 
 import streamlit as st
 
+import guard
 from core import FIELDS, SAMPLE, SOURCE, extract, portion_values, read_image, save, today
 from journal import load_plan, local_day
 from journal_ui import coach, diary, repeat_meal, target_summary, training
@@ -9,6 +10,7 @@ from photo_ui import meal_photo
 from ui_language import display
 
 st.set_page_config(page_title="Nutrition Check-in", page_icon="🥗", layout="centered")
+guard.gate()  # public deployments only: passcode and banner; no-op locally
 st.markdown("""<style>
 [data-testid="stAppViewContainer"],[data-testid="stHeader"]{background:#f8f7f3}
 [data-testid="stMainBlockContainer"]{max-width:790px;padding:3rem 1.4rem 4rem}

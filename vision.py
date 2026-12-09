@@ -11,6 +11,7 @@ from urllib.request import Request, urlopen
 from dotenv import dotenv_values
 from PIL import Image, ImageOps, UnidentifiedImageError
 
+import guard
 import sgfoodid
 
 ENV_FILE = Path(__file__).resolve().with_name(".env")
@@ -18,7 +19,11 @@ ENV_FILE = Path(__file__).resolve().with_name(".env")
 
 def settings():
     local = dotenv_values(ENV_FILE, encoding="utf-8-sig", interpolate=False)
-    return {**os.environ, **{k: v.strip() for k, v in local.items() if v and v.strip()}}
+    config = {**os.environ, **{k: v.strip() for k, v in local.items() if v and v.strip()}}
+    for key in guard.SECRET_KEYS:  # Streamlit Community Cloud secrets, when not exported as environment variables
+        if not config.get(key) and (value := guard.streamlit_secret(key)):
+            config[key] = value
+    return config
 
 ITEM = {
     "type": "object",
@@ -71,6 +76,7 @@ def model_reply(messages, model_setting, response_format=None):
     config = settings()
     if not config.get("OPENAI_API_KEY"):
         raise ValueError("Set OPENAI_API_KEY in the project's .env file.")
+    guard.spend()
     payload = {"model": config.get(model_setting) or "gpt-4.1-mini", "messages": messages}
     if response_format:
         payload["response_format"] = response_format
