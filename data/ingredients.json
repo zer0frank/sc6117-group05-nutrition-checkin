@@ -1,0 +1,234 @@
+{
+  "rice": {
+    "serving": "150 g cooked",
+    "cost": 0.6,
+    "kcal": 195,
+    "protein_g": 4,
+    "allergens": [],
+    "may_contain": [],
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "gluten_free",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "lentils": {
+    "serving": "200 g cooked",
+    "cost": 1.2,
+    "kcal": 230,
+    "protein_g": 18,
+    "allergens": [],
+    "may_contain": [],
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "gluten_free",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "broccoli": {
+    "serving": "100 g cooked",
+    "cost": 0.8,
+    "kcal": 35,
+    "protein_g": 2.4,
+    "allergens": [],
+    "may_contain": [],
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "gluten_free",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "tofu": {
+    "serving": "150 g",
+    "cost": 1.0,
+    "kcal": 180,
+    "protein_g": 18,
+    "allergens": [
+      "soy"
+    ],
+    "may_contain": [],
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "gluten_free",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "peanut": {
+    "serving": "30 g",
+    "cost": 0.5,
+    "kcal": 170,
+    "protein_g": 7,
+    "allergens": [
+      "peanut"
+    ],
+    "may_contain": [],
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "gluten_free",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "oats": {
+    "serving": "40 g",
+    "cost": 0.4,
+    "kcal": 150,
+    "protein_g": 5,
+    "allergens": [],
+    "may_contain": [
+      "peanut"
+    ],
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "chicken": {
+    "serving": "100 g cooked",
+    "cost": 1.5,
+    "kcal": 165,
+    "protein_g": 31,
+    "allergens": [],
+    "may_contain": [],
+    "diet_tags": [
+      "gluten_free",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "milk": {
+    "serving": "250 ml",
+    "cost": 0.8,
+    "kcal": 150,
+    "protein_g": 8,
+    "allergens": [
+      "milk"
+    ],
+    "may_contain": [],
+    "diet_tags": [
+      "vegetarian",
+      "pescatarian",
+      "gluten_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "egg": {
+    "serving": "1 egg",
+    "cost": 0.4,
+    "kcal": 75,
+    "protein_g": 6,
+    "allergens": [
+      "egg"
+    ],
+    "may_contain": [],
+    "diet_tags": [
+      "vegetarian",
+      "pescatarian",
+      "gluten_free",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "bread": {
+    "serving": "2 slices",
+    "cost": 0.4,
+    "kcal": 160,
+    "protein_g": 6,
+    "allergens": [
+      "wheat"
+    ],
+    "may_contain": [],
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "salmon": {
+    "serving": "100 g",
+    "cost": 3,
+    "kcal": 200,
+    "protein_g": 20,
+    "allergens": [
+      "fish"
+    ],
+    "may_contain": [],
+    "diet_tags": [
+      "pescatarian",
+      "gluten_free",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "shrimp": {
+    "serving": "100 g",
+    "cost": 2,
+    "kcal": 100,
+    "protein_g": 20,
+    "allergens": [
+      "shellfish"
+    ],
+    "may_contain": [],
+    "diet_tags": [
+      "pescatarian",
+      "gluten_free",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "almond": {
+    "serving": "30 g",
+    "cost": 1,
+    "kcal": 175,
+    "protein_g": 6,
+    "allergens": [
+      "tree_nuts"
+    ],
+    "may_contain": [],
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "gluten_free",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  },
+  "sesame": {
+    "serving": "10 g",
+    "cost": 0.3,
+    "kcal": 57,
+    "protein_g": 2,
+    "allergens": [
+      "sesame"
+    ],
+    "may_contain": [],
+    "diet_tags": [
+      "vegan",
+      "vegetarian",
+      "pescatarian",
+      "gluten_free",
+      "dairy_free"
+    ],
+    "evidence": "Synthetic teaching fixture; verify product labels and current SGD price before real use."
+  }
+}

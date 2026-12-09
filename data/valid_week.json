@@ -1,0 +1,556 @@
+{
+  "profile": {
+    "equipment": [
+      "dumbbell",
+      "bodyweight"
+    ],
+    "available_days": [
+      "Mon",
+      "Wed",
+      "Fri"
+    ],
+    "max_training_days": 3,
+    "min_rest_days": 2,
+    "max_consecutive_days": 2,
+    "max_volume_increase_pct": 20,
+    "max_load_increase_pct": 10,
+    "allergens": [
+      "peanut"
+    ],
+    "dietary_preferences": [
+      "vegan"
+    ],
+    "excluded_ingredients": [],
+    "daily_budget_sgd": 12,
+    "weekly_budget_sgd": 80,
+    "health_flags": [],
+    "nutrition_targets": {}
+  },
+  "workout": {
+    "days": [
+      {
+        "day": "Mon",
+        "exercises": [
+          {
+            "id": "goblet_squat",
+            "name": "Goblet squat",
+            "equipment": [
+              "dumbbell"
+            ],
+            "sets": 3,
+            "reps": 10,
+            "weight_kg": 10
+          }
+        ]
+      },
+      {
+        "day": "Tue",
+        "exercises": []
+      },
+      {
+        "day": "Wed",
+        "exercises": [
+          {
+            "id": "goblet_squat",
+            "name": "Goblet squat",
+            "equipment": [
+              "dumbbell"
+            ],
+            "sets": 3,
+            "reps": 10,
+            "weight_kg": 10
+          }
+        ]
+      },
+      {
+        "day": "Thu",
+        "exercises": []
+      },
+      {
+        "day": "Fri",
+        "exercises": [
+          {
+            "id": "goblet_squat",
+            "name": "Goblet squat",
+            "equipment": [
+              "dumbbell"
+            ],
+            "sets": 3,
+            "reps": 10,
+            "weight_kg": 10
+          }
+        ]
+      },
+      {
+        "day": "Sat",
+        "exercises": []
+      },
+      {
+        "day": "Sun",
+        "exercises": []
+      }
+    ]
+  },
+  "previous_workout": {
+    "days": [
+      {
+        "day": "Mon",
+        "exercises": [
+          {
+            "id": "goblet_squat",
+            "name": "Goblet squat",
+            "equipment": [
+              "dumbbell"
+            ],
+            "sets": 3,
+            "reps": 10,
+            "weight_kg": 10
+          }
+        ]
+      },
+      {
+        "day": "Tue",
+        "exercises": []
+      },
+      {
+        "day": "Wed",
+        "exercises": [
+          {
+            "id": "goblet_squat",
+            "name": "Goblet squat",
+            "equipment": [
+              "dumbbell"
+            ],
+            "sets": 3,
+            "reps": 10,
+            "weight_kg": 10
+          }
+        ]
+      },
+      {
+        "day": "Thu",
+        "exercises": []
+      },
+      {
+        "day": "Fri",
+        "exercises": [
+          {
+            "id": "goblet_squat",
+            "name": "Goblet squat",
+            "equipment": [
+              "dumbbell"
+            ],
+            "sets": 3,
+            "reps": 10,
+            "weight_kg": 10
+          }
+        ]
+      },
+      {
+        "day": "Sat",
+        "exercises": []
+      },
+      {
+        "day": "Sun",
+        "exercises": []
+      }
+    ]
+  },
+  "meals": {
+    "currency": "SGD",
+    "days": [
+      {
+        "day": "Mon",
+        "meals": [
+          {
+            "name": "Breakfast lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Lunch lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Dinner lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Tue",
+        "meals": [
+          {
+            "name": "Breakfast lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Lunch lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Dinner lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Wed",
+        "meals": [
+          {
+            "name": "Breakfast lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Lunch lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Dinner lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Thu",
+        "meals": [
+          {
+            "name": "Breakfast lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Lunch lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Dinner lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Fri",
+        "meals": [
+          {
+            "name": "Breakfast lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Lunch lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Dinner lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Sat",
+        "meals": [
+          {
+            "name": "Breakfast lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Lunch lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Dinner lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "day": "Sun",
+        "meals": [
+          {
+            "name": "Breakfast lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Lunch lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          },
+          {
+            "name": "Dinner lentil bowl",
+            "ingredients": [
+              {
+                "id": "rice",
+                "servings": 1.5
+              },
+              {
+                "id": "lentils",
+                "servings": 1
+              },
+              {
+                "id": "broccoli",
+                "servings": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

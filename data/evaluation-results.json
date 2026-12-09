@@ -1,0 +1,234 @@
+{
+  "cases": 19,
+  "matched": 19,
+  "results": [
+    {
+      "name": "PASS - compatible week",
+      "expected_valid": true,
+      "actual_valid": true,
+      "failed_rules": {
+        "workout": [],
+        "meals": []
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - missing equipment",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [
+          "EQUIPMENT"
+        ],
+        "meals": []
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - unavailable training day",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [
+          "AVAILABLE_DAYS"
+        ],
+        "meals": []
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - too many training days",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [
+          "AVAILABLE_DAYS"
+        ],
+        "meals": []
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - too few rest days",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [
+          "REST_DAYS"
+        ],
+        "meals": []
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - no rest all week",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [
+          "AVAILABLE_DAYS",
+          "PROGRESSION",
+          "REST_DAYS"
+        ],
+        "meals": []
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - sudden volume jump",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [
+          "PROGRESSION"
+        ],
+        "meals": []
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - sudden weight jump",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [
+          "PROGRESSION"
+        ],
+        "meals": []
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - missing training history",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [
+          "PROGRESSION"
+        ],
+        "meals": []
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - peanut allergen",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [],
+        "meals": [
+          "ALLERGENS"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - may-contain allergen",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [],
+        "meals": [
+          "ALLERGENS"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - daily food budget",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [],
+        "meals": [
+          "BUDGET"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - weekly food budget",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [],
+        "meals": [
+          "BUDGET"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - vegan preference",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [],
+        "meals": [
+          "DIET"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - excluded ingredient",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [],
+        "meals": [
+          "DIET"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - unknown ingredient",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [],
+        "meals": [
+          "INPUT"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - health review needed",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [
+          "SAFETY"
+        ],
+        "meals": [
+          "SAFETY"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "name": "FAIL - user protein target",
+      "expected_valid": false,
+      "actual_valid": false,
+      "failed_rules": {
+        "workout": [],
+        "meals": [
+          "NUTRITION_TARGETS"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "name": "PASS - reduced training week",
+      "expected_valid": true,
+      "actual_valid": true,
+      "failed_rules": {
+        "workout": [],
+        "meals": []
+      },
+      "matched": true
+    }
+  ]
+}

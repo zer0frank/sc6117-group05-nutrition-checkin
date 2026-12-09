@@ -1,0 +1,434 @@
+[
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 5,
+    "history": "available",
+    "accepted": false,
+    "independent_flags": [
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 5,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history",
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 100,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 100,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  },
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 160,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 160,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  },
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 5,
+    "history": "available",
+    "accepted": false,
+    "independent_flags": [
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 5,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history",
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 100,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 100,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  },
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 160,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "cut",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 160,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 5,
+    "history": "available",
+    "accepted": false,
+    "independent_flags": [
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 5,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history",
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 100,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 100,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 160,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 160,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 5,
+    "history": "available",
+    "accepted": false,
+    "independent_flags": [
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 5,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history",
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 100,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 100,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 160,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "maintain",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 160,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 5,
+    "history": "available",
+    "accepted": false,
+    "independent_flags": [
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 5,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history",
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 100,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 100,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 160,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight"
+    ],
+    "budget": 160,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 5,
+    "history": "available",
+    "accepted": false,
+    "independent_flags": [
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 5,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history",
+      "weekly budget"
+    ]
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 100,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 100,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 160,
+    "history": "available",
+    "accepted": true,
+    "independent_flags": []
+  },
+  {
+    "goal": "bulk",
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "budget": 160,
+    "history": "missing",
+    "accepted": false,
+    "independent_flags": [
+      "missing history"
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+meal_id,category,truth_kcal,truth_protein_g,truth_carbs_g,truth_fat_g,baseline_kcal,baseline_protein_g,baseline_carbs_g,baseline_fat_g,pipeline_kcal,pipeline_protein_g,pipeline_carbs_g,pipeline_fat_g
