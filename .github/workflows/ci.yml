@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Install from the lockfile (fails if uv.lock is stale)
+        run: uv sync --locked
+      - name: Lint
+        run: uv run ruff check .
+      - name: Unit and Streamlit AppTest suite (no API keys needed)
+        run: uv run python -m unittest
+      - name: Constraint regression scenarios
+        run: uv run python evaluate.py > /dev/null

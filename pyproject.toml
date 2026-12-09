@@ -1,0 +1,27 @@
+[project]
+name = "nutrition-checkin"
+version = "0.4.3.1"
+description = "Local Streamlit agent for tool-grounded meal logging and checked weekly training plans (SC6117 capstone, Track 3)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit==1.51.0",
+    "Pillow>=10",
+    "python-dotenv>=1,<2",
+]
+
+[dependency-groups]
+dev = ["ruff>=0.8"]
+
+[tool.uv]
+# Run-from-source application: dependencies are installed, the project itself is not built.
+package = false
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E9", "F", "I", "B"]
+# B008: Streamlit format_func defaults call a shared formatter factory on purpose. B905: zip() inputs are equal length by construction.
+ignore = ["B008", "B905"]
